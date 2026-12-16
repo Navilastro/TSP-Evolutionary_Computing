@@ -363,8 +363,8 @@ for gen in range(1, 101):
 
   population = next_population
 
-print("\n--- FINAL RESULTS ---")
-print("Best Chromosome (Tour):", best_solution)
+print("\n\tFINAL RESULTS:")
+print("Best Chromosome:", best_solution)
 print("Best Distance:", round(best_distance, 2))
 
 opt2_chrom = two_opt(best_solution)
