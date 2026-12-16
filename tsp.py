@@ -345,7 +345,7 @@ for gen in range(1, 101):
   next_population.append(best_solution[:])
 
   for i in range(99):
-    if i < 50:
+    if random.random() < 0.5:
       p1 = rank_based_selection(population)
       p2 = rank_based_selection(population)
     else:
